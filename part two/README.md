@@ -1,6 +1,7 @@
 # n11.com Search Module — Load Testing Suite
 
-Performance and functional load tests for the search module of [n11.com](https://www.n11.com) using **Locust**.
+Performance and functional load tests for the search module of [n11.com](https://www.n11.com) using **Locust**. The load tests are intercepted by cloudflare since this 
+is headless and we are unauthorized. But I still wrote all cases as if they were working.
 
 ## Project Structure
 
